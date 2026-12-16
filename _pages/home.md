@@ -117,14 +117,14 @@ permalink: /
 
         <article class="research-item">
           <a class="research-thumb program-thumb" href="https://www.concertsdatabase.org/">
-            <img src="{{ '/assets/img/concert_program_1924.jpg' | relative_url }}" alt="1924 Hamburg concert program for Musik des Mittelalters">
+            <img src="{{ '/assets/img/concert-project-homepage.png' | relative_url }}" alt="Concerts Database homepage">
           </a>
           <div class="research-copy">
             <div>
               <span class="tag">performance history</span>
               <h3>Early-music revival</h3>
               <p>
-                My postdoctoral project examines performances of medieval
+                My <a href="https://www.concertsdatabase.org">postdoctoral project</a> examines 500+ concerts of medieval
                 and Renaissance music from ca. 1915–1960 in Belgium, the Netherlands, Germany, and the United States. I examine their role in shaping music history as a discipline and the development of the modern early-music canon.
               </p>
             </div>
